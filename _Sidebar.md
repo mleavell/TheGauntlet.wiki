@@ -25,11 +25,11 @@
 * [Kinetic Charge & Cooldowns](https://github.com/mleavell/TheGauntlet/wiki/Kinetic-Charge-&-Cooldowns)
 * [Saves](https://github.com/mleavell/TheGauntlet/wiki/Saves)
 
-#### Player Classes
-* Juggernaut
-* Savant
-* Controller
-* Outsider
+#### [Player Classes](https://github.com/mleavell/TheGauntlet/wiki/Player-Classes)
+* [Juggernaut](https://github.com/mleavell/TheGauntlet/wiki/Juggernaut)
+* [Savant](https://github.com/mleavell/TheGauntlet/wiki/Savant)
+* [Controller](https://github.com/mleavell/TheGauntlet/wiki/Controller)
+* [Outsider](https://github.com/mleavell/TheGauntlet/wiki/Outsider)
 
 #### Difficulties
 * Future Optimizations
