@@ -25,8 +25,8 @@ Here is a listing of possible AI enemy classes that I came up with at best I wou
 1. **Escape Artist -** Set up traps to harm you. If you attack it it will run to the nearest corner if it turns past another corner before you see it it will teleport to a different point int the map.
 1. **Instigator -** Everytime you attack it it has a chance to switch places with another player.
 
-Checkout [The Tragedy of the Basic Guardian]() to find out why I only implemented one.
+Checkout [The Tragedy of the Basic Guardian](https://github.com/mleavell/TheGauntlet/wiki/The-Tragedy-of-the-Basic-Guardian) to find out why I only implemented one.
 
 ## Sections:
 
-[The Tragedy of the Basic Guardian]()
+[The Tragedy of the Basic Guardian](https://github.com/mleavell/TheGauntlet/wiki/The-Tragedy-of-the-Basic-Guardian)
