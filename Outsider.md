@@ -14,7 +14,7 @@ Outsiders have abilities less geared for direct combat and more towards setting 
 
 * **Pressure Bomb -** Player makes a sphere shaped tear between The Gauntlet dimension and a dimension with much higher air pressure, which makes onlookers see a warped version of what surrounds it. If an enemy comes in contact, what is left separating the two dimension will break and all surrounding enemies will be blasted back and damaged.
 
-* ## Current Abilities Listing:
+## Current Abilities Listing:
 
 * **Sixth Sense? -** Allows player to sense powerful enemies around them.
 * **Aether -** For a short time the player can walk through walls. 
