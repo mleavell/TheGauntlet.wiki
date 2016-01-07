@@ -1,8 +1,8 @@
-# Game Overview
-## Story
-## Original Concept
-## vs Now
-## Mega Maze: Mega Improbable
+#### Game Overview
+##### Story
+##### Original Concept
+##### vs Now
+##### Mega Maze: Mega Improbable
 
 # Working with Unreal
 ## Blueprints
