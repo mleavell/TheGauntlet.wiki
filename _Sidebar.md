@@ -1,5 +1,5 @@
 #### Game Overview
-##### Story
+##### [Story](google.com)
 ##### Original Concept
 ##### vs Now
 ##### Mega Maze: Mega Improbable
