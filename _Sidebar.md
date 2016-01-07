@@ -1,8 +1,8 @@
 #### Game Overview
-##### [Story](google.com)
-##### Original Concept
-##### vs Now
-##### Mega Maze: Mega Improbable
+* [Story](https://google.com)
+* Original Concept
+* vs Now
+* Mega Maze: Mega Improbable
 
 # Working with Unreal
 ## Blueprints
