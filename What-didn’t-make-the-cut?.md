@@ -18,4 +18,4 @@ There were some maze ideas that just weren’t good enough or that couldn’t be
 
 ## Mega Maze
 * A conglomerate of multiple same sized standard mazes (7 x 7) with the center replaced with an arena
-* For details on why this was scrapped check * [Mega Maze: Mega Improbable](https://github.com/mleavell/TheGauntlet/wiki/Mega-Maze:-Mega-Improbable)
+* For details on why this was scrapped check [Mega Maze: Mega Improbable](https://github.com/mleavell/TheGauntlet/wiki/Mega-Maze:-Mega-Improbable)
