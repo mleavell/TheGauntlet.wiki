@@ -1,8 +1,8 @@
-#### Game Overview
-* [Story](https://google.com)
-* Original Concept
-* vs Now
-* Mega Maze: Mega Improbable
+#### [Game Overview](https://github.com/mleavell/TheGauntlet/wiki/Game-Overview)
+* [Story](https://github.com/mleavell/TheGauntlet/wiki/Story)
+* [Original Concept](https://github.com/mleavell/TheGauntlet/wiki/Original-Concept)
+* [vs Now](https://github.com/mleavell/TheGauntlet/wiki/vs-Now)
+* [Mega Maze: Mega Improbable](https://github.com/mleavell/TheGauntlet/wiki/Mega-Maze:-Mega-Improbable)
 
 #### Working with Unreal
 * Blueprints
