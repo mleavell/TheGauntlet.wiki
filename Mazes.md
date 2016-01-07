@@ -3,7 +3,6 @@ The entirety of the game takes place within the innards of mazes. Each maze segm
 
 ## Sections:
 
-* [Mazes](https://github.com/mleavell/TheGauntlet/wiki/Mazes)
 * [Walls](https://github.com/mleavell/TheGauntlet/wiki/Walls)
 * [Standard Maze](https://github.com/mleavell/TheGauntlet/wiki/Standard-Maze)
 * [Shapeshifter Maze](https://github.com/mleavell/TheGauntlet/wiki/Shapeshifter-Maze)
