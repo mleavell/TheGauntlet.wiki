@@ -1,0 +1,1 @@
+Players can move forward, backward, and sideways using the standard W, A, S, D. You can sprint while moving by holding down the Shift key. To jump press the spacebar. The different player classes have unique traversal abilities that are described on their separate pages. 
