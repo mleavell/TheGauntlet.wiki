@@ -1,4 +1,4 @@
-Here is a listing of possible AI enemy classes that I came up with at best I would have only had time to implement 3 over the course of the semester:
+**Here is a listing of possible AI enemy classes that I came up with at best I would have only had time to implement 3 over the course of the semester:**
 
 1. **Basic Guardian -** The standard enemy class. A melee type with a couple of the player’s basic movement abilities. Its guard pattern is simple. Guards on a preset path, if it catches a glimpse of you or you make enough noise close to it it will inspect your location. If it sees you it come at you swinging.
 1. **Wanderer -** Base Guardian with no determined path
