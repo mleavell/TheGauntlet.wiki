@@ -18,14 +18,12 @@
 #### [AI](https://github.com/mleavell/TheGauntlet/wiki/AI)
 * [The Tragedy of the Basic Guardian](https://github.com/mleavell/TheGauntlet/wiki/The-Tragedy-of-the-Basic-Guardian)
 
-#### Player
-* General
-* Movement
-* Player Progression
-* Abilities
-* Tutorials
-* Kinetic Charge & Cooldowns
-* Saves
+#### [Player](https://github.com/mleavell/TheGauntlet/wiki/Player)
+* [Movement](https://github.com/mleavell/TheGauntlet/wiki/Movement)
+* [Player Progression](https://github.com/mleavell/TheGauntlet/wiki/Player-Progression)
+* [Abilities & Tutorials](https://github.com/mleavell/TheGauntlet/wiki/Abilities)
+* [Kinetic Charge & Cooldowns](https://github.com/mleavell/TheGauntlet/wiki/Kinetic-Charge-&-Cooldowns)
+* [Saves](https://github.com/mleavell/TheGauntlet/wiki/Saves)
 
 #### Player Classes
 * Juggernaut
