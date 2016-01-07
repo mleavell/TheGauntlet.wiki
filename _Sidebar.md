@@ -8,13 +8,12 @@
 * [Blueprints](https://github.com/mleavell/TheGauntlet/wiki/Blueprints)
 * [C++](https://github.com/mleavell/TheGauntlet/wiki/Cpp-(It-wouldn't-let-me-put-plus-signs))
 
-#### Mazes
-* Overview
-* Walls
-* Standard Maze
-* Shapeshifter Maze
-* Culling Maze
-* What didn’t make the cut?
+#### [Mazes](https://github.com/mleavell/TheGauntlet/wiki/Mazes)
+* [Walls](https://github.com/mleavell/TheGauntlet/wiki/Walls)
+* [Standard Maze](https://github.com/mleavell/TheGauntlet/wiki/Standard-Maze)
+* [Shapeshifter Maze](https://github.com/mleavell/TheGauntlet/wiki/Shapeshifter-Maze)
+* [Culling Maze](https://github.com/mleavell/TheGauntlet/wiki/Culling-Maze)
+* [What didn’t make the cut?](https://github.com/mleavell/TheGauntlet/wiki/What-didn%E2%80%99t-make-the-cut%3F)
 
 #### AI
 * The Tragedy of the Basic Guardian
