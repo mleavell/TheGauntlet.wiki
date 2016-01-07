@@ -31,7 +31,7 @@
 * [Controller](https://github.com/mleavell/TheGauntlet/wiki/Controller)
 * [Outsider](https://github.com/mleavell/TheGauntlet/wiki/Outsider)
 
-#### [Difficulties]()
-#### [Future Optimizations]()
-#### [Postmortem/ Lessons Learned]()
-#### [What’s Next]()
+#### [Difficulties](https://github.com/mleavell/TheGauntlet/wiki/Difficulties)
+#### [Future Optimizations](https://github.com/mleavell/TheGauntlet/wiki/Future-Optimizations)
+#### [Postmortem/ Lessons Learned](https://github.com/mleavell/TheGauntlet/wiki/Postmortem--Lessons-Learned)
+#### [What’s Next](https://github.com/mleavell/TheGauntlet/wiki/What%E2%80%99s-Next)
