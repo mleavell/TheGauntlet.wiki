@@ -16,3 +16,8 @@
 * Growing market for assets
 * Interaction between C++ and Blueprint Visual Scripting is for the most part seamlessly allowing me to jump from higher level to lower level for the most parts
 * There were a few things that you may just have to learn by trial and error when programming in Unreal that were really obnoxious
+
+## Sections:
+
+* [Blueprints](https://github.com/mleavell/TheGauntlet/wiki/Blueprints)
+* [C++](https://github.com/mleavell/TheGauntlet/wiki/Cpp-(It-wouldn't-let-me-put-plus-signs))
